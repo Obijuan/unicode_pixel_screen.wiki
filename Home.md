@@ -388,6 +388,12 @@ Vamos a empezar suponiendo que sólo tenemos una pantalla de un único carácter
 
 Estudiando el bloque unicode de los caracteres braile vemos que en total hay 256!. Están todas las combinaciones! Cada carácter lo podemos representar por tanto por un único byte. En esta figura se muestran los pesos de 8 píxeles que representan el binario natural. El de la derecha es el 0, y tiene peso 1. El siguiente es el bit 1, con peso 2... así hasta llegar al pixel de la izquierda que es el 7 con un peso de 128
 
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-01.svg)  
+
+En los caracteres unicode de braile el pixel de la esquina superior izquierda tiene el peso 1, el de abajo 2... La primera columna tiene pesos 1,2,4 y 8. En la siguiente columna los pesos son 16, 32, 64 y 128, empezando por arriba
+
+ 
+
 (Dibujo)  
 
 🚧 TODO 🚧
