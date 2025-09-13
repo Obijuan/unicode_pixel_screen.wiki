@@ -382,3 +382,12 @@ Así es como queda el terminal:
 
 Entre línea y línea de caracteres hay una separación, pero no impiden que se pueda usar como pantalla gráfica
 
+## Pantalla 1x1
+
+Vamos a empezar suponiendo que sólo tenemos una pantalla de un único carácter. Dentro de este carácter puede haber en total 8 píxeles
+
+Estudiando el bloque unicode de los caracteres braile vemos que en total hay 256!. Están todas las combinaciones! Cada carácter lo podemos representar por tanto por un único byte. En esta figura se muestran los pesos de 8 píxeles que representan el binario natural. El de la derecha es el 0, y tiene peso 1. El siguiente es el bit 1, con peso 2... así hasta llegar al pixel de la izquierda que es el 7 con un peso de 128
+
+(Dibujo)  
+
+🚧 TODO 🚧
