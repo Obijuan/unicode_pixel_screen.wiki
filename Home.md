@@ -394,6 +394,8 @@ En los caracteres unicode de braile el pixel de la esquina superior izquierda ti
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-02-braile-all.svg)   
 
-(Dibujo)  
+Lo interesante de esto es que el número que representan los píxeles encendidos del carácter son el valor bajo del código unicode. El caracter que se corresponde con el byte 0 tiene como código unicode 0x2800. El carácter unicode con todos los píxeles encendidos (byte 0xFF) se corresponde con el unicode 0x28FF
+
+
 
 🚧 TODO 🚧
