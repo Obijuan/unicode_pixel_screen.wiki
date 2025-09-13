@@ -392,7 +392,7 @@ Estudiando el bloque unicode de los caracteres braile vemos que en total hay 256
 
 En los caracteres unicode de braile el pixel de la esquina superior izquierda tiene el peso 1, el de abajo 2... La primera columna tiene pesos 1,2,4 y 8. En la siguiente columna los pesos son 16, 32, 64 y 128, empezando por arriba
 
- 
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-02-braile-all.svg)   
 
 (Dibujo)  
 
