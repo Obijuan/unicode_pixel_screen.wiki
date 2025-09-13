@@ -337,5 +337,6 @@ curses.endwin()
 
 Este es el resultado:
 
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-01-dibujos-anim.gif)  
 
 
