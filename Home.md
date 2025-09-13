@@ -9,7 +9,7 @@ A través de redes sociales me enteré de este pull-request que se hizo al kerne
 Echando un vistazo a los ficheros, vi estos asombrosos dibujos ASCII... en modo texto!!
 
 ```
- ⠀⠀⠀⠀⠀⠀⠀⢠⠴⠫⠩⠳⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+  ⠀⠀⠀⠀⠀⠀⠀⢠⠴⠫⠩⠳⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
  ⠀⠀⠀⠀⠀⠀⣠⠖⠏⠅⠅⠅⠅⠅⠝⢦⡀⠀⠀⠀⠀⠀⠀⠀⠀
  ⠀⠀⠀⢀⡴⠏⠅⠅⠅⠅⠅⠅⠅⠅⠅⠅⠝⢦⡀⠀⠀⠀⠀⠀⠀
  ⠀⠀⣸⠩⠨⠨⠨⠨⠨⠨⠨⠨⠨⠨⠨⠨⠨⠨⠳⡄⠀⠀⠀⠀
