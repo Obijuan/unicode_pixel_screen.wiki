@@ -339,4 +339,46 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-01-dibujos-anim.gif)  
 
+## Pixeles de la pantalla de texto
+
+En este experimento voy a mostrar todos los píxeles de la pantalla. En cada carácter hay 8 píxeles, situados en dos columnas. El carácter es este `⣿`
+
+* **Fichero**: Ej-02-screen-test.py
+
+```python
+#!/usr/bin/env python3
+# ──────────────────────────────────────────────────────
+# ── Mostrando todos los pixeles de la pantalla de texto
+# ──────────────────────────────────────────────────────
+import curses
+
+# ────── Constantes para determinar la visibilidad del cursor
+ON = 2
+OFF = 0
+
+# ────── Inicializacion
+stdscr = curses.initscr()
+
+# ── Ocultar el cursor
+curses.curs_set(OFF)
+
+# ── Mostrar todos los píxeles de la pantalla
+for y in range(23):
+    stdscr.addstr(y, 0, "⣿" * 80)
+
+
+# ── Esperar a que el usuario apriete una tecla
+stdscr.getch()
+
+# ── Volver a enseñar el cursor antes de terminar
+curses.curs_set(ON)
+
+# ── Terminar. Volver a la pantalla original del terminal
+curses.endwin()
+```
+Así es como queda el terminal:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-02-screen-all.png)  
+
+Entre línea y línea de caracteres hay una separación, pero no impiden que se pueda usar como pantalla gráfica
 
