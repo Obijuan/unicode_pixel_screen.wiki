@@ -805,6 +805,10 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-08-pant-1x1-plot-persist.gif)  
 
+## Pantalla 2x1
+
+Ahora pasamos a una pantalla de 2x1 caracteres, que se corresponde con una de 4x4 píxeles. Hay que transformar las coordenadas de pixel (x,y) a las del carácter en pantalla, y en ese carácter activar el pixel correspondiente. Tengo que pensar cómo hacerlo...
+
 🚧 TODO 🚧
 
 
