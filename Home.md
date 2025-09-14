@@ -1080,6 +1080,8 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-10-pant-4x1-plot-test.gif)  
 
+## Pantalla 4x2
+
 🚧 TODO 🚧
 
 
