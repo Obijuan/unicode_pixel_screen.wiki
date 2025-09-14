@@ -562,19 +562,29 @@ curses.curs_set(ON)
 curses.endwin()
 ```
 
+En esta figura se muestran los pesos de 8 píxeles que representan el binario natural. El de la derecha es el 0, y tiene peso 1. El siguiente es el bit 1, con peso 2... así hasta llegar al pixel de la izquierda que es el 7 con un peso de 128
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-01.svg)  
+
+Al observar la simulación del contador Braile, obtenemos el peso de cada píxel. El pixel que parpadea a la máxima frecuencia tendrá el peso 1, el siguiente más rápido es el 2, luego el 4... y por último el más lento tendrá un peso de 128
+
+En esta figura se muestran los pesos encontrados. El orden es diferente al esperado. Los menos pesos los tienen los 3 bits de la primera columna, desde el superior al inferior: 1, 2, y 4. Los siguientes pesos están en esos mismos pixeles pero de la siguiente columna: 8, 16, 32
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-02-braile-all.svg)   
+
+Los mayores pesos están en los píxeles de la última fila. El de la izquierda tiene 64 y el de la derecha 128
+
+
 🚧 TODO 🚧
 
 
 # ---------
 🚧 TODO 🚧
 
-Estudiando el bloque unicode de los caracteres braile vemos que en total hay 256!. Están todas las combinaciones! Cada carácter lo podemos representar por tanto por un único byte. En esta figura se muestran los pesos de 8 píxeles que representan el binario natural. El de la derecha es el 0, y tiene peso 1. El siguiente es el bit 1, con peso 2... así hasta llegar al pixel de la izquierda que es el 7 con un peso de 128
-
-![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-01.svg)  
 
 En los caracteres unicode de braile el pixel de la esquina superior izquierda tiene el peso 1, el de abajo 2... La primera columna tiene pesos 1,2,4 y 8. En la siguiente columna los pesos son 16, 32, 64 y 128, empezando por arriba
 
-![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-02-braile-all.svg)   
+
 
 Lo interesante de esto es que el número que representan los píxeles encendidos del carácter son el valor bajo del código unicode. El caracter que se corresponde con el byte 0 tiene como código unicode 0x2800. El carácter unicode con todos los píxeles encendidos (byte 0xFF) se corresponde con el unicode 0x28FF
 
