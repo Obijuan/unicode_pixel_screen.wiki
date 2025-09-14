@@ -945,6 +945,10 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-09-pant-2x1-plot-test.gif)  
 
+## Pantalla 4x1
+
+
+
 🚧 TODO 🚧
 
 
