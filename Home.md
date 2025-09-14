@@ -574,6 +574,21 @@ En esta figura se muestran los pesos encontrados. El orden es diferente al esper
 
 Los mayores pesos están en los píxeles de la última fila. El de la izquierda tiene 64 y el de la derecha 128
 
+### La funcion braile_from_pos
+
+Dentro de un caracter (pantalla 1x1) estamos interesados en poder encender el pixel indicado por las coordenadas (x,y), donde $x ∈ [0,1]$ y $y ∈ [0,3]$. Esta función devuelve el valor del byte unicode
+
+Este mapeo se consigue con la siguiente función:
+
+$$
+f(x, y) = 
+\begin{cases}
+2^{3x+y} & \text{si } y < 3 \\
+2^{x+6} & \text{si } y = 3
+\end{cases}
+$$
+
+
 
 🚧 TODO 🚧
 
