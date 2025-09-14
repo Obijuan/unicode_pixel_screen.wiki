@@ -700,16 +700,112 @@ La animación es la mismo que hemos hecho antes
 
 El objetivo ahora es hacer un ploteado persistente. Esto es, que NO se borren los píxeles anteriores. Para ello tengo que definirme mi propia pantalla virtual, de 1x1. El plot se hace primero en esta pantalla, pero aplicando un OR entre lo que había antes y el nuevo pixel a dibujar. El valor resultante es el que tenemos en la pantalla virtual, que luego la enviamos a la pantalla física para dibujarlo
 
+En este ejemplo encendemos todos los píxeles del carácter, uno a uno, mediante la nueva rutina de plot. Al dibujar un pixel el resto permanecen
+
+* **Fichero**: Ej-08-pant-1x1-plot-persistent.py
+
+```python
+#!/usr/bin/env python3
+# ──────────────────────────────────────────────────────
+# ── Pantalla 1x1. Funcion de plot persistente
+# ──────────────────────────────────────────────────────
+import curses
+import time
+
+# ────── Tiempo de espera entre fotogramas
+WAIT = 0.4
+
+# ────── Pantalla virtual de 1x1 pixeles
+pantalla = [[0]]
+
+
+# ────── Refrescar la pantalla 1x1 en la pantalla de ncurses
+def pantalla_refresh():
+    stdscr.addstr(0, 0, chr(0x2800 + pantalla[0][0]))
+    stdscr.refresh()
+
+
+# ──────────────────────────────────────────────────────────────────────
+# ── Obtener el codigo unicode braile (byte) a partir de la posicion
+# ── del pixel (x,y) dentro del carácter
+# ── x ∈ [0,1]
+# ── y ∈ [0,3]
+# ──────────────────────────────────────────────────────────────────────
+def braile_from_pos(x, y):
+
+    # ──── La funcion tiene valores diferentes segun los casos
+    # ──── Caso normal (y<3)
+    # ──── Caso especial (y=3)
+    cod = 1 << (3*x + y) if y < 3 else 1 << (x + 6)
+    return cod
+
+
+# ──────────────────────────────────────────────────────────────────────
+# ── Dibujar en la pantalla 1x1 el pixel de la posicion (x,y)
+# ── x ∈ [0,1]
+# ── y ∈ [0,3]
+# ── El ploteado se hace en la pantalla virtual 1x1, y se combina con
+# ── lo que ya hubiese antes
+# ──────────────────────────────────────────────────────────────────────
+def plot(x, y):
+    # -- Obtener el byte a partir de (x,y)
+    b = braile_from_pos(x, y)
+
+    # ── Obtener el valor actual de la pantalla
+    value = pantalla[0][0]
+
+    # ── Calcular el nuevo valor
+    value = value | b
+
+    # ── Actualizar la pantalla virtual
+    pantalla[0][0] = value
+
+    # ── Mostrarlo en la pantalla real
+    pantalla_refresh()
+
+
+# ────────────────
+# ──     MAIN
+# ────────────────
+
+# ────── Constantes para determinar la visibilidad del cursor
+ON = 2
+OFF = 0
+
+# ────── Inicializacion
+stdscr = curses.initscr()
+
+# ── Ocultar el cursor
+curses.curs_set(OFF)
+
+# ───────── Dibujar todos los pixeles
+
+# ── Para cada linea...
+for y in range(4):
+
+    # ── Dibujar pixeles en la linea actual
+    for x in range(2):
+        plot(x, y)
+        time.sleep(WAIT)
+
+
+stdscr.addstr(2, 0, "Pulsa una tecla")
+
+# ── Esperar a que el usuario apriete una tecla
+stdscr.getch()
+
+# ── Volver a enseñar el cursor antes de terminar
+curses.curs_set(ON)
+
+# ── Terminar. Volver a la pantalla original del terminal
+curses.endwin()
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-08-pant-1x1-plot-persist.gif)  
+
 🚧 TODO 🚧
 
 
-# ---------
-🚧 TODO 🚧
-
-
-En los caracteres unicode de braile el pixel de la esquina superior izquierda tiene el peso 1, el de abajo 2... La primera columna tiene pesos 1,2,4 y 8. En la siguiente columna los pesos son 16, 32, 64 y 128, empezando por arriba
-
-
-
-Lo interesante de esto es que el número que representan los píxeles encendidos del carácter son el valor bajo del código unicode. El caracter que se corresponde con el byte 0 tiene como código unicode 0x2800. El carácter unicode con todos los píxeles encendidos (byte 0xFF) se corresponde con el unicode 0x28FF
 
