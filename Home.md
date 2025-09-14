@@ -386,6 +386,89 @@ Entre línea y línea de caracteres hay una separación, pero no impiden que se 
 
 Vamos a empezar suponiendo que sólo tenemos una pantalla de un único carácter. Dentro de este carácter puede haber en total 8 píxeles
 
+### Animaciones horizontales, de 2 fotogramas
+
+Para familiarizarnos con los píxeles y los códigos unicode de braile vamos a hacer algunas animaciones sencillas. Comenzamos con animaciones de 2 fotogramas, haciendo que el pixel se mueva horizontalmente por las 4 filas del carácter
+
+* **Fichero**: Ej-03-pant-1x1-anim-1.py
+
+```python
+#!/usr/bin/env python3
+# ──────────────────────────────────────────────────────
+# ── Pantalla 1x1. Animaciones sencillas
+# ──────────────────────────────────────────────────────
+import curses
+import time
+
+# ────── Tiempo de espera entre fotogramas
+WAIT = 0.5
+
+
+# ────────────────────────────────────────────────────────────
+# ── Generar la animacion a partir de la lista de caracteres
+# ────────────────────────────────────────────────────────────
+def animate(anim):
+
+    # ── Numero de veces a repetir la animacion
+    for _ in range(4):
+
+        # ── Animación de los caracteres dados
+        for car in anim:
+
+            # ── Mostrar caracter actual y esperar
+            stdscr.addstr(0, 0, car)
+            stdscr.refresh()
+            time.sleep(WAIT)
+
+
+# ────────────────
+# ──     MAIN
+# ────────────────
+
+# ────── Caracteres de la animación
+anim1 = ['⠁', '⠈']
+anim2 = ['⠂', '⠐']
+anim3 = ['⠄', '⠠']
+anim4 = ['⡀', '⢀']
+
+# ────── Constantes para determinar la visibilidad del cursor
+ON = 2
+OFF = 0
+
+# ────── Inicializacion
+stdscr = curses.initscr()
+
+# ── Ocultar el cursor
+curses.curs_set(OFF)
+
+animate(anim1)
+animate(anim2)
+animate(anim3)
+animate(anim4)
+
+stdscr.addstr(2, 0, "Pulsa una tecla")
+
+# ── Esperar a que el usuario apriete una tecla
+stdscr.getch()
+
+# ── Volver a enseñar el cursor antes de terminar
+curses.curs_set(ON)
+
+# ── Terminar. Volver a la pantalla original del terminal
+curses.endwin()
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-03-pant-1x1-anim-horiz.gif)  
+
+El pixel se mueve horizontalmente por las 4 filas del carácter
+
+### Animaciones verticales, de 4 fotogramas
+
+# ---------
+🚧 TODO 🚧
+
 Estudiando el bloque unicode de los caracteres braile vemos que en total hay 256!. Están todas las combinaciones! Cada carácter lo podemos representar por tanto por un único byte. En esta figura se muestran los pesos de 8 píxeles que representan el binario natural. El de la derecha es el 0, y tiene peso 1. El siguiente es el bit 1, con peso 2... así hasta llegar al pixel de la izquierda que es el 7 con un peso de 128
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-01.svg)  
@@ -396,7 +479,6 @@ En los caracteres unicode de braile el pixel de la esquina superior izquierda ti
 
 Lo interesante de esto es que el número que representan los píxeles encendidos del carácter son el valor bajo del código unicode. El caracter que se corresponde con el byte 0 tiene como código unicode 0x2800. El carácter unicode con todos los píxeles encendidos (byte 0xFF) se corresponde con el unicode 0x28FF
 
-### Primera animación
 
 
 
