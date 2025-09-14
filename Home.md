@@ -696,6 +696,10 @@ curses.endwin()
 
 La animación es la mismo que hemos hecho antes
 
+### Ploteado persistente
+
+El objetivo ahora es hacer un ploteado persistente. Esto es, que NO se borren los píxeles anteriores. Para ello tengo que definirme mi propia pantalla virtual, de 1x1. El plot se hace primero en esta pantalla, pero aplicando un OR entre lo que había antes y el nuevo pixel a dibujar. El valor resultante es el que tenemos en la pantalla virtual, que luego la enviamos a la pantalla física para dibujarlo
+
 🚧 TODO 🚧
 
 
