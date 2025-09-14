@@ -499,4 +499,17 @@ Lo interesante de esto es que el número que representan los píxeles encendidos
 
 Vamos a hacer una animación más, de 8 fotogramas. Ahora el pixel recorre el perímetro del carácter en sentido horario
 
+El código sigue siendo el mismo. Estos son los fotogramas de la nueva animación:
+
+```python
+# ────── Caracteres de la animación
+anim = ['⠁', '⠈', '⠐', '⠠', '⢀', '⡀', '⠄', '⠂']
+```
+
+* **Fichero**: Ej-05-pant-1x1-anim-3-perim.py
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-05-pant-1x1-anim-perim.gif)  
+
 🚧 TODO 🚧
