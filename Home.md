@@ -807,7 +807,19 @@ Este es el resultado:
 
 ## Pantalla 2x1
 
-Ahora pasamos a una pantalla de 2x1 caracteres, que se corresponde con una de 4x4 píxeles. Hay que transformar las coordenadas de pixel (x,y) a las del carácter en pantalla, y en ese carácter activar el pixel correspondiente. Tengo que pensar cómo hacerlo...
+Ahora pasamos a una pantalla de 2x1 caracteres, que se corresponde con una de 4x4 píxeles. Hay que transformar las coordenadas de pixel (x,y) a las del carácter en pantalla, y en ese carácter activar el pixel. Tengo que pensar cómo hacerlo...
+
+Ya lo tengo solucionado. Tenemos 3 tipos de coordenadas:
+
+* **Coordenadas del pixel (x,y)**. Son las coordenadas absolutas del pixel, tomando como referencia el origen, que está en el pixel de la esquina izquierda superior
+* **Coordenadas del carácter (xc,yc)**: Son las coordenadas del carácter donde está el pixel
+* **Coordenadas locales (xl, yl)**: Son las coordenadas del pixel referidas al carácter actual
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-02x01-coordenadas.svg)  
+
+Al hacer un plot(x,y) partimos de las coordenadas del pixel y hay que obtener las coordenadas de carácter (xc,yc) y las coordenadas locales (xl, yl). La relación entre las coordenadas se muestra en esta figura
+
+(dibujo)  
 
 🚧 TODO 🚧
 
