@@ -466,6 +466,20 @@ El pixel se mueve horizontalmente por las 4 filas del carácter
 
 ### Animaciones verticales, de 4 fotogramas
 
+Para seguir familiarizándome con los caracteres, voy a hacer ahora unas animaciones del pixel en vertical, en las dos columnas. El código es el mismo que antes, pero sólo cambia la lista con los fotogramas de la animación. Ahora la animación tiene 4 fotogramas para cada columna
+
+```python
+# ────── Caracteres de la animación
+anim1 = ['⠁', '⠂', '⠄', '⡀']
+anim2 = ['⠈', '⠐', '⠠', '⢀']
+```
+
+* **Fichero**: Ej-04-pant-1x1-anim-2.py
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-04-pant-1x1-anim-vert.gif)  
+
 # ---------
 🚧 TODO 🚧
 
@@ -479,8 +493,10 @@ En los caracteres unicode de braile el pixel de la esquina superior izquierda ti
 
 Lo interesante de esto es que el número que representan los píxeles encendidos del carácter son el valor bajo del código unicode. El caracter que se corresponde con el byte 0 tiene como código unicode 0x2800. El carácter unicode con todos los píxeles encendidos (byte 0xFF) se corresponde con el unicode 0x28FF
 
+# 2025-09-14
 
+### Animación: Recorriendo el perímetro
 
-
+Vamos a hacer una animación más, de 8 fotogramas. Ahora el pixel recorre el perímetro del carácter en sentido horario
 
 🚧 TODO 🚧
