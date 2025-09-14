@@ -480,19 +480,6 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-04-pant-1x1-anim-vert.gif)  
 
-# ---------
-🚧 TODO 🚧
-
-Estudiando el bloque unicode de los caracteres braile vemos que en total hay 256!. Están todas las combinaciones! Cada carácter lo podemos representar por tanto por un único byte. En esta figura se muestran los pesos de 8 píxeles que representan el binario natural. El de la derecha es el 0, y tiene peso 1. El siguiente es el bit 1, con peso 2... así hasta llegar al pixel de la izquierda que es el 7 con un peso de 128
-
-![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-01.svg)  
-
-En los caracteres unicode de braile el pixel de la esquina superior izquierda tiene el peso 1, el de abajo 2... La primera columna tiene pesos 1,2,4 y 8. En la siguiente columna los pesos son 16, 32, 64 y 128, empezando por arriba
-
-![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-02-braile-all.svg)   
-
-Lo interesante de esto es que el número que representan los píxeles encendidos del carácter son el valor bajo del código unicode. El caracter que se corresponde con el byte 0 tiene como código unicode 0x2800. El carácter unicode con todos los píxeles encendidos (byte 0xFF) se corresponde con el unicode 0x28FF
-
 # 2025-09-14
 
 ### Animación: Recorriendo el perímetro
@@ -512,4 +499,82 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-05-pant-1x1-anim-perim.gif)  
 
+### Analizando los pesos
+
+El primer carácter del bloque braile tiene todos los píxeles apagados. Su valor es 0x2800. El último carácter es el 0x28FF, y tiene todos los píxeles encendidos. Hay por tanto 256 caracteres unicode. Esto se puede representar mediante un byte normal, pero lo que tenemos que determinar es el orden de los pixeles dentro del carácter, y ver al bit de qué peso se corresponden con el byte natural
+
+Para obtener el carácter a partir de su código unicode utilizamos la función `chr()`. Esta es la llamada a realizar:
+
+```python
+chr(0x2800 + i)
+```
+
+Donde `i` es un byte normal, que va desde 0 hasta 0xFF (255). En lo que estamos interesados es en concoer el mapeado entre el byte normal y su representación en pantalla. Por ello vamos a probar este programa **contador**, que realiza una animación de 255 fotogramas, uno por cada carácter braile
+
+* **Fichero**: Ej-06-pant-1x1-anim-count
+
+```python
+#!/usr/bin/env python3
+# ──────────────────────────────────────────────────────
+# ── Pantalla 1x1. Contador de píxeles
+# ──────────────────────────────────────────────────────
+import curses
+import time
+
+# ────── Tiempo de espera entre fotogramas
+WAIT = 0.2
+
+# ────────────────
+# ──     MAIN
+# ────────────────
+
+# ────── Constantes para determinar la visibilidad del cursor
+ON = 2
+OFF = 0
+
+# ────── Inicializacion
+stdscr = curses.initscr()
+
+# ── Ocultar el cursor
+curses.curs_set(OFF)
+
+
+# ── Animación del contador. Recorrer todos los caracteres braile
+# ── mostrándolo en la posión (0,0) y esperando un tiempo
+for i in range(256):
+    # ── Obtener el carácter unicode a partir de su codigo
+    car = chr(0x2800 + i)
+
+    # ── Mostrarlo en la pantalla
+    stdscr.addstr(0, 0, car)
+    stdscr.refresh()
+    time.sleep(WAIT)
+
+stdscr.addstr(2, 0, "Pulsa una tecla")
+
+# ── Esperar a que el usuario apriete una tecla
+stdscr.getch()
+
+# ── Volver a enseñar el cursor antes de terminar
+curses.curs_set(ON)
+
+# ── Terminar. Volver a la pantalla original del terminal
+curses.endwin()
+```
+
 🚧 TODO 🚧
+
+
+# ---------
+🚧 TODO 🚧
+
+Estudiando el bloque unicode de los caracteres braile vemos que en total hay 256!. Están todas las combinaciones! Cada carácter lo podemos representar por tanto por un único byte. En esta figura se muestran los pesos de 8 píxeles que representan el binario natural. El de la derecha es el 0, y tiene peso 1. El siguiente es el bit 1, con peso 2... así hasta llegar al pixel de la izquierda que es el 7 con un peso de 128
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-01.svg)  
+
+En los caracteres unicode de braile el pixel de la esquina superior izquierda tiene el peso 1, el de abajo 2... La primera columna tiene pesos 1,2,4 y 8. En la siguiente columna los pesos son 16, 32, 64 y 128, empezando por arriba
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-01x01-02-braile-all.svg)   
+
+Lo interesante de esto es que el número que representan los píxeles encendidos del carácter son el valor bajo del código unicode. El caracter que se corresponde con el byte 0 tiene como código unicode 0x2800. El carácter unicode con todos los píxeles encendidos (byte 0xFF) se corresponde con el unicode 0x28FF
+
