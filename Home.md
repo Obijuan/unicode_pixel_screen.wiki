@@ -947,6 +947,19 @@ Este es el resultado:
 
 ## Pantalla 4x1
 
+En la pantalla de 4x1 caracteres disponemos de 8x4 píxeles
+
+* Coordenada x de pixel: 3 bits
+  * $x = x_2x_1x_0$
+  * Coordenada x del carácter: $x_c = x_2x_1$ (2 bits)
+  * Coordenada x local $x_l = x_0$ (1 bit)
+* Coordenada y de pixel: 2 bits
+  * $y = y_1y_0$
+  * Coordenada y del carácter: $y_c = 0$
+  * Coordenada y del pixel: $y_l = y_1y_0$
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-04x01-01-coordenadas.svg)  
+
 
 
 🚧 TODO 🚧
