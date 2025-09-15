@@ -1084,7 +1084,11 @@ Este es el resultado:
 
 ## Pantalla 4x2
 
-Ya tengo la pantalla 4x2 lista. Este es el código:
+Ya tengo la pantalla 4x2 lista. Tiene 8x8 píxeles. Tanto la x como la y tiene 3 bits. Su estructura es la mostrada en este dibujo:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/pantalla-04x02-01-coordenadas.svg)  
+
+Este es el código:
 
 * **Fichero**: Ej-11-pant-4x2-plot.py
 
