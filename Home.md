@@ -1347,7 +1347,7 @@ curses.endwin()
 
 Este es el resultado:
 
-
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-12-pant-8x4-plot-test.gif)  
 
 🚧 TODO 🚧
 
