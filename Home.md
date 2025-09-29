@@ -1345,6 +1345,10 @@ curses.curs_set(ON)
 curses.endwin()
 ```
 
+Este es el resultado:
+
+
+
 🚧 TODO 🚧
 
 
