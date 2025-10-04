@@ -1680,6 +1680,31 @@ Y esta es la animación:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-15-sprites-manic-miner.gif)  
 
+### Más sprites
+
+* **Fichero**: [Ej-16-sprite-manic-miner-2.py](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Examples/Ej-16-sprite-manic-miner-2.py)  
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/2025-10-04-img02-sprites-Manic-miner.png)  
+
+Aquí se ponen todos los sprites en modo texto:
+
+```
+Resultado:
+⢀⣤⣴⠆⠀⢀⣤⣴⠆⠀⢀⣤⣴⠆ ⠀⣠⣤⡶
+⠀⢿⡾⠂⠀⠀⢿⡾⠂⠀⠀⢿⡾⠂ ⠀⠸⣷⠗⠀
+⣰⣿⢿⣆⠀⢰⡏⣿⡆⠀⣰⣿⢿⣆ ⣠⣾⣿⣷⣄
+⢩⡿⣳⡍⠀⠈⢻⡞⠁⠀⢩⡿⣳⡍ ⢉⡼⠟⢷⣩
+⠈⠉⠈⠉⠀⠀⠈⠉⠀⠀⠈⠉⠈⠉ ⠈⠉⠀⠈⠁⠀
+⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⢒⣐⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+
+⢿⡻⣟⡿⢿⡻⣟⡿⢿⡻⣟⡿⢿⡻⣟⡿⢿⡻⣟⡿⢿⡻⣟⡿⢿⡻⣟⡿⢿⡻⣟⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠙⠀⠈⠈⠙⠀⠈⠈⠙⠀⠈⠈⠙⠀⠈⠈⠙⠀⠈⠈⠙⠀⠈⠈⠙⠀⠈⠈⠙⠀⠈⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⡔⢉⠆⠀⠀⠀⢻⣿⣿⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠈⠁⢕⠄⠀⠀⠘⠀⡟⠀
+```
 
 🚧 TODO 🚧
 
