@@ -1674,6 +1674,10 @@ Resultado:
 ⠈⠉⠈⠉⠀⠀⠈⠉⠀⠀⠈⠉⠈⠉ ⠈⠉⠀⠈⠁⠀
 ```
 
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/2025-10-04-Manic-miner.png)  
+
+Y esta es la animación:
+
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-15-sprites-manic-miner.gif)  
 
 
