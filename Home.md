@@ -1653,7 +1653,7 @@ curses.endwin()
 
 Este es el resultado:
 
-
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-14-sprites-blinky-led.gif)  
 
 🚧 TODO 🚧
 
