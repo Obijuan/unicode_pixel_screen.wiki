@@ -1663,6 +1663,18 @@ Es el momento de hacer pruebas con los sprites del manic miner!!
 
 * **Fichero**: [Ej-15-sprite-manic-miner.py](https://github.com/Obijuan/unicode_pixel_screen/raw/refs/heads/main/wiki/Log/Examples/Ej-15-sprite-manic-miner.py)  
 
+Así es como quedan los sprites:
+
+```
+Resultado:
+⢀⣤⣴⠆⠀⢀⣤⣴⠆⠀⢀⣤⣴⠆ ⠀⣠⣤⡶
+⠀⢿⡾⠂⠀⠀⢿⡾⠂⠀⠀⢿⡾⠂ ⠀⠸⣷⠗⠀
+⣰⣿⢿⣆⠀⢰⡏⣿⡆⠀⣰⣿⢿⣆ ⣠⣾⣿⣷⣄
+⢩⡿⣳⡍⠀⠈⢻⡞⠁⠀⢩⡿⣳⡍ ⢉⡼⠟⢷⣩
+⠈⠉⠈⠉⠀⠀⠈⠉⠀⠀⠈⠉⠈⠉ ⠈⠉⠀⠈⠁⠀
+```
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-15-sprites-manic-miner.gif)  
 
 
 🚧 TODO 🚧
