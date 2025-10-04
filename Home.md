@@ -1655,6 +1655,16 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-14-sprites-blinky-led.gif)  
 
+# 2025-10-04
+
+## Manic miner
+
+Es el momento de hacer pruebas con los sprites del manic miner!!
+
+* **Fichero**: [Ej-15-sprite-manic-miner.py](https://github.com/Obijuan/unicode_pixel_screen/raw/refs/heads/main/wiki/Log/Examples/Ej-15-sprite-manic-miner.py)  
+
+
+
 🚧 TODO 🚧
 
 
