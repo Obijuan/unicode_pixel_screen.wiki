@@ -1700,6 +1700,12 @@ Este es el pantallazo de la pantalla 1:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/2025-10-05-Manic-miner-pantalla1.png)  
 
+El Manic Miner lo utilicé como ejemplo en este log: [Learn-zx-spectrum-asm](https://github.com/Obijuan/Learn-zx-spectrum-asm/wiki/LOG), para aprender asm del z80. Ahí están algunos sprites del Manic miner
+
+
+
+  
+
 
 
 🚧 TODO 🚧
