@@ -2065,4 +2065,9 @@ Y en esta **animación** lo vemos en funcionamiento:
 
 
 🚧 TODO 🚧
+* Refactorizar en clases
+* Crear modulo pixel_text
+* Subir a pypi?
+* Controlar el manic miner con las teclas
+* Implementar el salto
 
