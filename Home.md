@@ -1708,7 +1708,7 @@ En este ejemplo se dibuja una parte de la pantalla 1 (no es la origianal) donde 
 
 Este es un pantallazo del juego:
 
-![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/2025-10-04-img02-sprites-Manic-miner.png)  
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/2025-10-05-Img02-Manic-miner-pantalla1.png)  
 
 En esta **animación** lo vemos en funcionamiento:
 
