@@ -1702,13 +1702,22 @@ Este es el pantallazo de la pantalla 1:
 
 El Manic Miner lo utilicé como ejemplo en este log: [Learn-zx-spectrum-asm](https://github.com/Obijuan/Learn-zx-spectrum-asm/wiki/LOG), para aprender asm del z80. Ahí están algunos sprites del Manic miner
 
+En este ejemplo se dibuja una parte de la pantalla 1 (no es la origianal) donde hay llaves, suelo, ladrillos y estalactitas en el techo. En este escenario se anima el personaje, que se mueve de izquierda a derecha. No recoge las llaves de momento
 
+* **Fichero**: [Ej-17-Manic-miner-pantalla-1.py](https://github.com/Obijuan/unicode_pixel_screen/raw/refs/heads/main/wiki/Log/Examples/Ej-17-Manic-miner-pantalla-1.py)  
 
-  
+Este es un pantallazo del juego:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/2025-10-04-img02-sprites-Manic-miner.png)  
+
+En esta **animación** lo vemos en funcionamiento:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-17-manic-miner-pantalla-1.gif)  
 
 
 
 🚧 TODO 🚧
 
+* Dibujar los sprites con ATRIBUTOS
 
 
