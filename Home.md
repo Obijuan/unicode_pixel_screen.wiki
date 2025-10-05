@@ -1688,6 +1688,18 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/2025-10-04-img02-sprites-Manic-miner.png)  
 
+# 2025-10-05
+
+## Manic miner
+
+Es el momento de dibujar trozos de la pantalla 1 del manic mine
+
+Se puede jugar online al manic miner original del ZX-Spectrum en este enlace:  https://funhtml5games.com/?play=manicminer
+
+Este es el pantallazo de la pantalla 1:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/2025-10-05-Manic-miner-pantalla1.png)  
+
 
 
 🚧 TODO 🚧
