@@ -2055,5 +2055,14 @@ curses.curs_set(ON)
 curses.endwin()
 ```
 
+Este es un pantallazo:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/2025-10-05-Img-03-Manic-miner-pantalla1-color.png)  
+
+Y en esta **animación** lo vemos en funcionamiento:
+
+![](https://github.com/Obijuan/unicode_pixel_screen/blob/main/wiki/Log/Images/Ej-18-manic-miner-pantalla-1-color.gif)    
+
+
 🚧 TODO 🚧
 
